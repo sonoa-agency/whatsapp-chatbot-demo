@@ -1,6 +1,6 @@
 # ديمو شات بوت واتساب (WhatsApp-Style Chatbot Demo)
 
-محاكاة كاملة لبوت رد آلي لنشاط تجاري بأسلوب محادثة واتساب — يعمل **100% داخل المتصفح**: بدون خادم، بدون API، بدون أي اعتماديات. الديمو من تطوير [وكالة صُنع](https://sonoa.online)، و**ديمو داخلي بيوضح الشكل والمنطق، مش مشروع عميل**.
+محاكاة كاملة لبوت رد آلي لنشاط تجاري بأسلوب محادثة واتساب، ويعمل **100% داخل المتصفح**: بدون خادم، بدون API، بدون أي اعتماديات. الديمو من تطوير [وكالة صُنع](https://sonoa.online)، و**ديمو داخلي بيوضح الشكل والمنطق، مش مشروع عميل**.
 
 ![معاينة الديمو](assets/screenshot.png)
 
@@ -8,13 +8,13 @@
 
 - **محرك نوايا (Intent Engine)** بسيط وواضح: كلمات مفتاحية ← رد جاهز، مكتوب بأسلوب يسهل على أي مطور تعديله.
 - **تجربة واقعية**: مؤشر "يكتب الآن…"، تأخير يناسب طول الرد، وردود سريعة بأزرار.
-- **واجهة عربية RTL** بتصميم واتساب المألوف — العميل يرى شكل الخدمة قبل طلبها.
+- **واجهة عربية RTL** بتصميم واتساب المألوف، فالعميل يرى شكل الخدمة قبل طلبها.
 - **نقطة بداية جاهزة**: مثال مبني لصيدلية، ويتحول لأي نشاط (مطعم، عيادة، متجر) بتعديل ملف واحد.
-- **بدون أي بنية تحتية**: مفيش سيرفر ولا مفاتيح API — الملفات كلها ثابتة وتشتغل من أي استضافة.
+- **بدون أي بنية تحتية**: مفيش سيرفر ولا مفاتيح API، فالملفات كلها ثابتة وتشتغل من أي استضافة.
 
 ## التشغيل
 
-افتح `index.html` في المتصفح مباشرة — لا يحتاج أي تثبيت.
+افتح `index.html` في المتصفح مباشرة، ولا يحتاج أي تثبيت.
 
 ## تحويله لنشاطك التجاري
 
@@ -27,7 +27,7 @@ var BOT_WELCOME = 'أهلاً بك في …';
 // 2) الردود السريعة
 var QUICK_REPLIES = ['مواعيد العمل', 'التوصيل', …];
 
-// 3) النوايا: كلمات مفتاحية ورد — أضف أو عدّل بحرية
+// 3) النوايا: كلمات مفتاحية ورد، أضف أو عدّل بحرية
 var INTENTS = [
   { name: 'hours', keywords: ['مواعيد', 'مفتوح'], reply: 'مواعيد عملنا…' },
   …
@@ -51,17 +51,17 @@ HTML + CSS + JavaScript عادي، بدون أي مكتبة أو خطوة بنا
 
 ## كيف يتحول هذا لبوت واتساب حقيقي؟
 
-هذا الديمو يعرض تجربة المستخدم فقط. النسخة الإنتاجية تربط نفس منطق النوايا بـ WhatsApp Business API (أو Telegram/Messenger) — تواصل معنا عبر [sonoa.online](https://sonoa.online) لتفاصيل التنفيذ.
+هذا الديمو يعرض تجربة المستخدم فقط. النسخة الإنتاجية تربط نفس منطق النوايا بـ WhatsApp Business API (أو Telegram/Messenger)، تواصل معنا عبر [sonoa.online](https://sonoa.online) لتفاصيل التنفيذ.
 
 ## الرخصة
 
-MIT — استخدمه بحرية في مشاريعك.
+MIT: استخدمه بحرية في مشاريعك.
 
 ---
 
 # WhatsApp-Style Chatbot Demo
 
-A complete simulation of a business reply bot in a WhatsApp-style chat — running **100% in the browser**: no server, no API, no dependencies. Built by [Sonoa Agency](https://sonoa.online). This is an **in-house demo that shows the look and the logic, not client work**.
+A complete simulation of a business reply bot in a WhatsApp-style chat, running **100% in the browser**: no server, no API, no dependencies. Built by [Sonoa Agency](https://sonoa.online). This is an **in-house demo that shows the look and the logic, not client work**.
 
 ![Demo preview](assets/screenshot.png)
 
@@ -88,7 +88,7 @@ var BOT_WELCOME = 'Welcome to …';
 // 2) quick replies
 var QUICK_REPLIES = ['Opening hours', 'Delivery', …];
 
-// 3) intents: keywords and reply — add or edit freely
+// 3) intents: keywords and reply, add or edit freely
 var INTENTS = [
   { name: 'hours', keywords: ['hours', 'open'], reply: 'We are open…' },
   …
@@ -112,8 +112,8 @@ Plain HTML, CSS and JavaScript. No library, no build step.
 
 ## How does this become a real WhatsApp bot?
 
-This demo shows the user experience only. A production version connects the same intent logic to the WhatsApp Business API (or Telegram/Messenger) — reach us through [sonoa.online](https://sonoa.online) for the implementation details.
+This demo shows the user experience only. A production version connects the same intent logic to the WhatsApp Business API (or Telegram/Messenger), reach us through [sonoa.online](https://sonoa.online) for the implementation details.
 
 ## License
 
-MIT — use it freely in your projects.
+MIT licence: use it freely in your projects.
