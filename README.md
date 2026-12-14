@@ -4,6 +4,8 @@
 
 ![معاينة الديمو](assets/screenshot.png)
 
+**معاينة مباشرة:** https://sonoa-agency.github.io/whatsapp-chatbot-demo/
+
 ## إيه اللي بيوضحه؟
 
 - **محرك نوايا (Intent Engine)** بسيط وواضح: كلمات مفتاحية ← رد جاهز، مكتوب بأسلوب يسهل على أي مطور تعديله.
